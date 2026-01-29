@@ -1,0 +1,12 @@
+utils/__pycache__/
+Dockerfile
+data/nepse_data.csv
+data/nepse_processed.csv
+data/__pycache__/
+models/__pycache__/ 
+nepse_informer_training logs.txt
+Makefile
+environment.yml
+checkpoints/informer_NEPSE_ftM_sl60_ll30_pl7_dm512_nh8_el2_dl1_df2048_atprob_fc5_ebtimeF_dtTrue_mxTrue_NEPSE_forecast_0
+checkpoints
+results/nepse_informer_training logs.txt
